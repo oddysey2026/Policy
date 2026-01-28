@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidad | CODE ODYSSEY</title>
+    <meta
+      name="description"
+      content="Política de privacidad de CODE ODYSSEY, app educativa de ciberseguridad ética."
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #05070f;
+        --bg-soft: rgba(8, 12, 24, 0.85);
+        --card: rgba(13, 19, 38, 0.9);
+        --accent: #00f3ff;
+        --accent-2: #00ff9d;
+        --text: #e8f1ff;
+        --muted: #b3c0dd;
+        --border: rgba(0, 243, 255, 0.18);
+        --glow: 0 0 24px rgba(0, 243, 255, 0.3);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: var(--text);
+        background: radial-gradient(circle at top, #101a3c 0%, #05070f 48%, #03050b 100%);
+        background-size: 140% 140%;
+        animation: drift 18s ease-in-out infinite;
+      }
+
+      .stars {
+        position: fixed;
+        inset: 0;
+        background-image: radial-gradient(#ffffff33 1px, transparent 1px),
+          radial-gradient(#ffffff22 1px, transparent 1px),
+          radial-gradient(#ffffff1a 2px, transparent 2px);
+        background-size: 120px 120px, 180px 180px, 260px 260px;
+        background-position: 0 0, 40px 60px, 80px 120px;
+        opacity: 0.55;
+        pointer-events: none;
+        animation: twinkle 9s ease-in-out infinite;
+      }
+
+      header {
+        padding: 64px 24px 32px;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+      }
+
+      header h1 {
+        font-size: clamp(2rem, 3vw, 3rem);
+        margin: 0 0 12px;
+        color: var(--accent);
+        text-shadow: var(--glow);
+        letter-spacing: 1px;
+      }
+
+      header p {
+        margin: 0 auto;
+        max-width: 720px;
+        color: var(--muted);
+        line-height: 1.6;
+        font-size: 1rem;
+      }
+
+      main {
+        position: relative;
+        z-index: 1;
+        padding: 0 24px 64px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .card {
+        width: min(900px, 100%);
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: clamp(24px, 4vw, 48px);
+        box-shadow: 0 20px 60px rgba(3, 8, 18, 0.65);
+        backdrop-filter: blur(6px);
+        animation: float 10s ease-in-out infinite;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(0, 243, 255, 0.12);
+        color: var(--accent);
+        border: 1px solid var(--border);
+        padding: 8px 16px;
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .section {
+        margin-top: 32px;
+      }
+
+      .section h2 {
+        margin: 0 0 12px;
+        font-size: 1.25rem;
+        color: var(--accent-2);
+      }
+
+      .section p,
+      .section li {
+        color: var(--muted);
+        line-height: 1.7;
+        font-size: 1rem;
+      }
+
+      ul {
+        margin: 12px 0 0 20px;
+        padding: 0;
+      }
+
+      footer {
+        text-align: center;
+        padding: 24px;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .highlight {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      @keyframes twinkle {
+        0%,
+        100% {
+          opacity: 0.5;
+        }
+        50% {
+          opacity: 0.8;
+        }
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      @keyframes drift {
+        0%,
+        100% {
+          background-position: 0% 0%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        body,
+        .stars,
+        .card {
+          animation: none;
+        }
+      }
+
+      @media (max-width: 600px) {
+        header {
+          padding-top: 48px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true"></div>
+    <header>
+      <div class="badge">CODE ODYSSEY · Política de Privacidad</div>
+      <h1>Tu privacidad, nuestro compromiso</h1>
+      <p>
+        CODE ODYSSEY es una aplicación educativa de ciberseguridad ética que funciona
+        100% offline. Esta página describe de forma clara qué información se maneja
+        cuando utilizas la app.
+      </p>
+    </header>
+
+    <main>
+    
+        <section class="section">
+          <h2>1. Información que recopilamos</h2>
+          <p>
+            <strong>No recopilamos datos personales.</strong> La aplicación no solicita
+            nombre, correo electrónico, número de teléfono ni datos de pago.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>2. Datos que se almacenan en tu dispositivo</h2>
+          <p>La app guarda únicamente información local necesaria para tu progreso:</p>
+          <ul>
+            <li>avance por planetas y misiones,</li>
+            <li>niveles y XP,</li>
+            <li>rachas y estadísticas,</li>
+            <li>preferencias dentro de la app.</li>
+          </ul>
+          <p>Estos datos se almacenan solo en tu dispositivo y no se envían a ningún servidor.</p>
+        </section>
+
+        <section class="section">
+          <h2>3. Conexiones de red</h2>
+          <p>La aplicación no requiere conexión a internet ni realiza conexiones externas.</p>
+        </section>
+
+        <section class="section">
+          <h2>4. Compartición de datos</h2>
+          <p>No compartimos datos con terceros porque no recopilamos ni transmitimos datos.</p>
+        </section>
+
+        <section class="section">
+          <h2>5. Compras y publicidad</h2>
+          <p>La app no incluye compras dentro de la aplicación ni publicidad.</p>
+        </section>
+
+        <section class="section">
+          <h2>6. Seguridad</h2>
+          <p>
+            Al ser una app offline y sin transmisión de datos, el riesgo de exposición es
+            mínimo. Te recomendamos mantener tu dispositivo protegido.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>7. Privacidad de menores</h2>
+          <p>CODE ODYSSEY es un producto educativo. No recopilamos datos personales de usuarios de ninguna edad.</p>
+        </section>
+
+        <section class="section">
+          <h2>8. Cambios en esta política</h2>
+          <p>
+            Si actualizamos esta política, cambiaremos la fecha de “Última actualización”
+            y publicaremos la nueva versión.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>9. Contacto</h2>
+          <p>Si tienes preguntas sobre esta política, utiliza el correo de contacto indicado en la ficha de Google Play.</p>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      © 2026 CODE ODYSSEY. Aprender a defender comienza con respetar tu privacidad.
+    </footer>
+  </body>
+</html>
